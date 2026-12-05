@@ -12,8 +12,7 @@ Notebooks and scripts are numbered in the order they should be run.
 
 | File | Env | Purpose |
 |---|---|---|
-| `01a_single_samp_QC_and_unsupervised_clustering.ipynb` | R (`seurat5`) | Load each Xenium sample, QC, and per-sample clustering |
-| `01d_merged_samp_and_unsupervised_clustering.default_seg.PyEnv.ipynb` | Python (`cellcomm_py39`) | Merge samples, Harmony integration, clustering and annotation |
+| `01_merged_samp_and_unsupervised_clustering.default_seg.PyEnv.ipynb` | Python (`cellcomm_py39`) | Merge samples, Harmony integration, clustering and annotation |
 
 ### 2. AT8 / GFAP IF masks
 
